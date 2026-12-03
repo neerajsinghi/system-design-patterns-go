@@ -1,5 +1,7 @@
 # Sharding (Hash vs Range Partitioning)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--sharding.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 One bookshelf got too full, and one helper couldn't fetch fast enough. So the books moved to several shelves, and each book lives on exactly one. But which?

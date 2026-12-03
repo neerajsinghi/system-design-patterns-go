@@ -1,5 +1,7 @@
 # Cursor Pagination
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--cursor-pagination.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The art table has a tall pile of drawings, newest on top. Nia looks at three at a time and says, "Next, skip the top three." But while Nia looks, friends add new drawings on top. Now the top three are different, and Nia sees old ones again.

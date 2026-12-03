@@ -1,5 +1,7 @@
 # Serve-Stale (stale-if-error)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--serve-stale.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the zoo gate, Kai has a note from the keeper saying where the baby panda is. When the note gets old, Kai throws it out and asks again. One day the keeper can't be reached, and all Kai can say is "sorry."

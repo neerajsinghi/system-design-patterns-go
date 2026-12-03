@@ -1,5 +1,7 @@
 # Gossip (Epidemic) Protocol
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--gossip.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The big slide is closed, and every kid at recess needs to know. If one kid has to tell everybody, that kid gets worn out, and if that kid stays home, nobody hears.

@@ -1,5 +1,7 @@
 # Sidecar
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--sidecar.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Every kid on our street needs the same chores done: answer the door, check who's there, write down who came, and knock again when a neighbor doesn't answer. Some kids are too little to learn all that, and teaching each one takes forever.

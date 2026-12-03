@@ -1,5 +1,7 @@
 # Fallback (Graceful Degradation)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--fallback.mp4) (video, 7 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Your lemonade stand sells fresh lemonade, but some days the squeezer breaks. Sending every friend away would be silly, so you keep a list of next-best things. First, fresh. If that fails, the jug you made this morning, if it isn't too old. If that's gone, plain water. Only after all that do you say sorry. You tell each friend which one they got.

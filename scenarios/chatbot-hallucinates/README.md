@@ -1,5 +1,7 @@
 # Scenario: The Support Chatbot Makes Things Up
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--chatbot-hallucinates.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A new helper at the sofa shop answered every question from memory. "You have two weeks to bring it back," said the helper, but that rule had changed. The helper even promised a special deal nobody had made.

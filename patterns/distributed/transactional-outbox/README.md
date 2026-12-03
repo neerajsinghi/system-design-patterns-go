@@ -1,5 +1,7 @@
 # Transactional Outbox
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--transactional-outbox.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Kai runs the toy library. When a friend borrows a truck, Kai writes it in the big book and then must tell the shelf keeper. Sometimes the lunch bell rings in between, and the keeper never hears.
@@ -42,7 +44,7 @@ sequenceDiagram
     participant R as Relay
     participant B as Broker
     participant C as Consumer (dedup by ID)
-    S->>DB: BEGIN; INSERT order; INSERT outbox(#1); COMMIT
+    S->>DB: BEGIN, INSERT order, INSERT outbox(#1), COMMIT
     loop every interval
         R->>DB: SELECT unpublished ORDER BY id
         R->>B: publish #1

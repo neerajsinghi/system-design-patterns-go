@@ -1,5 +1,7 @@
 # Conditional Requests (ETag, If-None-Match, If-Match)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--conditional-requests.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Our class keeps one big story, with a number in the corner, and every kid has a copy. Mia used to ask for a whole new copy each day. Now Mia asks, "Is it still number three?" The teacher says, "Yes, keep yours." No copying needed.

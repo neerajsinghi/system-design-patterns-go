@@ -1,5 +1,7 @@
 # LSM Tree (Log-Structured Merge Tree)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--lsm-tree.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Keeping every friend's favourite snack in one neat book means squeezing in and rewriting pages all day. So Ana scribbles changes on a small notepad. When it fills up, Ana sorts it, staples it into a little booklet, puts it on top of a stack and never changes it again.

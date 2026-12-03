@@ -1,5 +1,7 @@
 # Two-Tier Cache (L1 In-Process + L2 Shared, with Hot-Key Replication)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--two-tier-cache.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the zoo's help desk, each question goes to its own window. Then everyone wanted to know when the penguins eat, and the penguin window got a huge line. Every other question at that window got stuck too, while other windows sat quiet.

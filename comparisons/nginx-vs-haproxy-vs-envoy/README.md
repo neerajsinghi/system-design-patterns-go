@@ -2,6 +2,8 @@
 
 Three open-source proxies compared for the job of load balancing and proxying traffic: at the edge of a system, in front of a service tier, and inside a service mesh, with a note on where managed cloud load balancers fit.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--nginx-vs-haproxy-vs-envoy.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Three crossing guards help kids get to the right classroom. The first guard reads a rule book printed every morning. To change a rule, a new guard with the new book steps in, and the old guard finishes walking the kids already crossing. The second guard has the same kind of book but also a walkie-talkie for small changes, like "room 3 is closed". The third guard has no book at all and listens to the head teacher on the walkie-talkie all day.

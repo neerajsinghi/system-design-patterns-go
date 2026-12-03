@@ -1,5 +1,7 @@
 # Scenario: Payment Deducted, but No Order
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--charged-but-no-order.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the toy shop, Mia paid, but the coin counter answered slowly, so the shopkeeper said, "Payment failed." Mia's coins were gone and there was no toy. Paying again took more coins. Sometimes the shopkeeper got called away mid-sale and forgot it, and the delivery kid heard about the wrong toys.

@@ -1,5 +1,7 @@
 # Semantic Cache
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--ai--semantic-cache.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the aquarium desk, every question meant a long walk downstairs to the fish expert. "Where's the shark?" and "Which way to the big teeth fish?" are one question, but an exact-words notebook sees two.

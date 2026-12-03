@@ -1,5 +1,7 @@
 # Health Check (Liveness, Readiness, Heartbeats)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--health-check.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Sam couldn't join soccer, so the doctor gave Sam medicine. That was silly. The only trouble was a flooded field, and medicine can't dry a field.

@@ -1,5 +1,7 @@
 # Rate Limiter: Token Bucket
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--rate-limiter-token-bucket.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the pizza place arcade, one kid could hog the games all night and leave none for anyone else. Now each kid gets a little cup that holds five play coins. A grown-up drops in a new coin every so often, but a full cup can't get any fuller. Each game costs one coin.

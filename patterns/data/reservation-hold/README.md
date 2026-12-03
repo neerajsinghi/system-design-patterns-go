@@ -1,5 +1,7 @@
 # Reservation Hold (TTL holds with a reaper)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--reservation-hold.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Two friends want the last seats at the puppet show, but their coins are at home. Saving seats until someone says "never mind" leaves empty chairs, because kids just wander off. So the seats get saved with a sand timer, both together or neither.

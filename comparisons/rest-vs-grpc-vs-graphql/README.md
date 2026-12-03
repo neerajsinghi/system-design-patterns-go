@@ -2,6 +2,8 @@
 
 Three styles of API for the same job, one program asking another for data or actions over a network, compared for public APIs, browser and mobile clients, and service-to-service calls.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--rest-vs-grpc-vs-graphql.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The school kitchen has three ways to hand out snacks. At the first, every snack has its own window with a sign, and a helper keeps spare copies of popular snacks at the front so nobody waits. At the second, you and the cook share a secret card with numbered boxes, so orders are tiny and quick, but only kids holding the card can order. At the third, there is one window. You draw exactly what you want on one plate, and the cook runs all over the kitchen to fill it.

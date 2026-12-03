@@ -1,5 +1,7 @@
 # Per-Key Ordering (partition by key + resequencer)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--per-key-ordering.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Four friends bake cakes from step cards. Hand the cards to whoever is free, and Pia frosts a cake Jo hasn't baked yet. Yuck.

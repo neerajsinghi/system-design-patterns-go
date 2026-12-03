@@ -1,5 +1,7 @@
 # Scenario: The Ticketing Site Sells the Same Seat Twice
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--seat-double-booking.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Tickets for the school play sold fast. Two kids looked at seat five, saw it free, and both took it, and both got tickets. Kids who walked away left seats marked taken, so those stayed empty. And when a payment note arrived twice, families paid twice.

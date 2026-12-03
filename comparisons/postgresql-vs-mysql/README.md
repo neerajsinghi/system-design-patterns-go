@@ -2,6 +2,8 @@
 
 This page compares PostgreSQL with MySQL using its default InnoDB storage engine, as the general-purpose relational database behind an application.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--postgresql-vs-mysql.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Two libraries let kids fix mistakes in their books.

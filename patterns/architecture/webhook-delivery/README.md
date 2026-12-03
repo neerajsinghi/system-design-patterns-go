@@ -1,5 +1,7 @@
 # Webhook Delivery
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--webhook-delivery.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Pizza delivery gets tricky when nobody answers the door. The driver comes back later, waiting longer each time, so the same pizza can show up twice. Every box has an order number. If Max's family already has that number, they say thanks and don't eat or pay twice.

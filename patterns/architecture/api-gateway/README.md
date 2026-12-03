@@ -1,5 +1,7 @@
 # API Gateway
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--api-gateway.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The zoo has lots of animal houses, and every keeper used to stop every kid to check tickets. It took ages, and kids got lost.

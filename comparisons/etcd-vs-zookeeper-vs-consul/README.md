@@ -2,6 +2,8 @@
 
 A comparison of three consensus-backed stores used for coordination: leader election, locks, configuration, membership and service discovery.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--etcd-vs-zookeeper-vs-consul.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The class needs one kid to hold the art closet key, and everyone must agree who. The helpers vote with a show of hands, and nothing counts until most hands go up. The kid with the key must keep waving at the helpers; stop waving, and the key goes back. Other kids can ask to be told the moment the key changes hands. One team of helpers also keeps a list of who is good at which job and checks they are awake.

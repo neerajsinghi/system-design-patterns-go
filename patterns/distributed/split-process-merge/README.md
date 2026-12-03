@@ -1,5 +1,7 @@
 # Split-Process-Merge (chunked parallel jobs)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--split-process-merge.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The class has a very long banner to paint. One kid would need all day, and one spilled paint cup would ruin everything.

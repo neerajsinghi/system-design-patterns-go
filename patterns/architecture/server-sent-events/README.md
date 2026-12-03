@@ -1,5 +1,7 @@
 # Server-Sent Events (SSE)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--server-sent-events.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Story time at the library just keeps going, part after part, and the kids only listen. Every part has a number.

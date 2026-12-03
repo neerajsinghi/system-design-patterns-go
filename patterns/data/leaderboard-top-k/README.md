@@ -1,5 +1,7 @@
 # Leaderboard and Top-K (Skip-List Sorted Set and Space-Saving Heavy Hitters)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--leaderboard-top-k.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 After the big race, the kids stand in a long line, best score first. "What place did I come?" meant counting everyone ahead of you. So the line got signs: "Jump to Mia, that skips four kids." Take big jumps, then smaller ones, adding up the skips, and you know your place quickly.

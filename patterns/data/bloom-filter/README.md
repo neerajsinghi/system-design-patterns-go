@@ -1,5 +1,7 @@
 # Bloom Filter
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--bloom-filter.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The club keeps its full list of members in a big book up in the attic, and climbing up each time is slow. Most kids who ask never joined anyway. So a sticker chart hangs by the door. Each name always points to the same three squares, and joining puts a star on all three.

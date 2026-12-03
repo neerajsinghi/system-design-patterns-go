@@ -1,5 +1,7 @@
 # CDC Cache Invalidation
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--cdc-cache-invalidation.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The school lunch board kept showing the wrong food. Some helpers changed the cook's book and forgot to wipe the board. One slow kid copied out the old soup, the board got wiped, and then the kid wrote the old soup back up.

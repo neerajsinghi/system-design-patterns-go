@@ -1,5 +1,7 @@
 # Scenario: The Consumer Credits the Same Order Twice
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--consumer-double-processing.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At reading club, a helper goes through a stack of cards and gives a star per finished book. The helper marks the spot only now and then. When helpers swapped, the new one started from the last mark and gave the same stars again. Then came a smudged card. The helper quit, started over, gave more stars, and reached the same card.

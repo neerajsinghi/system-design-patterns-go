@@ -1,5 +1,7 @@
 # Competing Consumers
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--competing-consumers.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 There are too many chores for one kid, so five friends share a pile of chore cards. Each friend takes the top card and flips a sand timer, and the card stays hidden while the sand runs. Chore done? Throw the card away.

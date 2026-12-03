@@ -1,5 +1,7 @@
 # Scenario: The LLM Bill Grows Faster Than Usage
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--llm-bill-explodes.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the question booth, every word cost a coin, and every question went to the priciest expert. Each time, you had to repeat your whole chat so far. Lots of kids asked the same few things in their own words and paid every time. Then one stuck toy kept asking and spent a month's coins before lunch.

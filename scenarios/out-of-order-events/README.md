@@ -1,5 +1,7 @@
 # Scenario: Order Events Arrive Out of Sequence
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--out-of-order-events.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the pet shop, every puppy got three cards: chosen, paid, going home. Any of eight helpers grabbed any card, and the quickest finished first. So families heard "Your puppy is coming" before paying. Some cards came late from the other shop. Helpers threw out cards that made no sense, and puppies got stuck.

@@ -1,5 +1,7 @@
 # Bulkhead
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--bulkhead.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At Noor's birthday party, all the helpers shared every job. Then the balloon pump got slow. One by one, the helpers went to the balloon table and stood there waiting, until nobody was left to paint faces or cut cake.

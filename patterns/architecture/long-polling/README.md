@@ -1,5 +1,7 @@
 # Long Polling
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--long-polling.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Every few minutes, Zoe called Grandma to ask, "Anything new?" Nearly always the answer was no, and real news sat waiting for the next call.

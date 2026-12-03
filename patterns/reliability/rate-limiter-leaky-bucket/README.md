@@ -1,5 +1,7 @@
 # Rate Limiter: Leaky Bucket
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--rate-limiter-leaky-bucket.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The little goat on the farm can only chew one carrot at a time. When every kid rushes over with carrots together, the goat gets a sore tummy.

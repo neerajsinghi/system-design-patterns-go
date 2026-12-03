@@ -1,5 +1,7 @@
 # Snowflake IDs (Distributed Unique ID Generation)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--snowflake-id.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Every drawing in art class needs its own label, and the labels should show which came first. Asking the teacher for the next number meant a long line at one desk, and no teacher meant no labels.

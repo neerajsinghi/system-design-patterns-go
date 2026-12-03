@@ -1,5 +1,7 @@
 # Scatter-Gather
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--scatter-gather.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The birthday party is about to start, and the balloons are hiding somewhere in the house. Looking in one room at a time takes forever. Waiting for everyone to come back is no better, because one friend stuck in the attic holds up the whole party.

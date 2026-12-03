@@ -2,6 +2,8 @@
 
 Storing and searching embeddings inside PostgreSQL compared with running a purpose-built vector database, for semantic search, RAG retrieval and recommendations.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--pgvector-vs-dedicated-vector-databases.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The toy shop keeps a notebook for every toy: price, shelf, who bought it. Now it also wants to find toys that feel alike. One idea: write a "feels like" note into the same notebook, so the shopkeeper can ask "soft, under five coins, in stock" all at once. The other idea: hire a second shop next door that only sorts toys by feel. It is very quick with millions of toys, but every new toy must be told to both shops.

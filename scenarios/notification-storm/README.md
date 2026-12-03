@@ -1,5 +1,7 @@
 # Scenario: A Celebrity Post Floods the Push Pipeline
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--notification-storm.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A very popular kid sent party invitations to the whole town. They went in the same sack as urgent notes like "Your ride is here," so those notes came too late. Carriers rushed, the post office said "Slow down," they tried again at once, and it got stricter. Houses where nobody lived got tried forever.

@@ -1,5 +1,7 @@
 # Dead-Letter Queue
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--dead-letter-queue.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Pip the mail carrier has one letter for a house that nobody can find. Pip keeps going back to look, and the other letters in the bag get later and later.

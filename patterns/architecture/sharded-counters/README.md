@@ -1,5 +1,7 @@
 # Sharded Counters
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--sharded-counters.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the fair, kids vote for the best pumpkin by dropping a bean in a jar. The jar has a tiny neck, so only one hand fits at a time. The line gets long, and a bigger crowd only makes it longer.

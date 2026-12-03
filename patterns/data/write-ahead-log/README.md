@@ -1,5 +1,7 @@
 # Write-Ahead Log (WAL)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--write-ahead-log.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Ravi builds a huge block castle, but at bedtime it sometimes gets swept away mid-build. Saving the whole castle after each block would take forever. So before placing any block, Ravi writes one line on a long paper strip: "Red block on the left tower." Only then does Ravi place it.

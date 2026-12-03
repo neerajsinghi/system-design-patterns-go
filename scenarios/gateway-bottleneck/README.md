@@ -1,5 +1,7 @@
 # Scenario: The API Gateway Melts During the Sale
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--gateway-bottleneck.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The school fair opened and everyone arrived at once. For every child, the gate keeper ran to the office to check a wristband, then opened and shut a heavy door. One family kept sending in far too many kids. A second gate keeper only sent more runners, and the office's answers came too late.

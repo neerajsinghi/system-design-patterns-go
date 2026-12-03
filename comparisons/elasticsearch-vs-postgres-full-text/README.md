@@ -2,6 +2,8 @@
 
 A dedicated search engine compared with the search built into the database you already run, for the job of finding and ranking documents by the words in them.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--elasticsearch-vs-postgres-full-text.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The school keeps every story in one big filing cabinet. To find stories about dragons, the teacher can flip through the cabinet's own word list, which is always up to date and right there. Or the school can hire a librarian with a huge card catalogue next door. The librarian is great at guessing which story you really want, even with misspelled words, but needs a copy of every new story and is a second later to hear about it.

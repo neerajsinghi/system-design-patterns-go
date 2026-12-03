@@ -1,5 +1,7 @@
 # Lamport Clocks and Vector Clocks
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--lamport-vector-clocks.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Three friends at a sleepover add to copies of a treasure map in different rooms, and nobody has a clock. Who drew what first?

@@ -1,5 +1,7 @@
 # Scenario: Semantic Search Gets Slow, Then Gets Wrong
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--slow-vector-search.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 To find a costume like "something scary," the teacher checked every costume in the giant dress-up room. As the room filled, that got slow. So the teacher sorted costumes into bins and peeked in only a few. Fast again. Then space suits arrived. No bin fit, so they scattered into old bins, and searches missed many of them. Still fast, just wrong.

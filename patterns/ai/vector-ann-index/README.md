@@ -1,5 +1,7 @@
 # Vector ANN Index (IVF)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--ai--vector-ann-index.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 You love a book about a friendly dragon and want the most similar books in the library. Comparing yours with every book on every shelf would take until bedtime, and longer each year.

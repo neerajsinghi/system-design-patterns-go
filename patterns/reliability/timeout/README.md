@@ -1,5 +1,7 @@
 # Timeout and Deadline Propagation
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--timeout.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The campfire song starts soon, and you want marshmallows. You ask Ana, who asks Ben, who asks Cara at the far tent. If nobody sets a time, you could wait all night. If each kid picks their own long wait, you give up and leave while Cara is still digging through bags for nobody.
@@ -36,7 +38,7 @@ sequenceDiagram
     G->>O: X-Request-Timeout-Ms: 200
     Note over O: 30ms local work, keep 20ms reserve
     O->>I: X-Request-Timeout-Ms: 150
-    Note over I: slow; ctx expires at 150ms
+    Note over I: slow, ctx expires at 150ms
     I-->>O: context.DeadlineExceeded
     O-->>G: 504 (with 20ms to spare)
     G-->>C: 504 before the client's deadline

@@ -2,6 +2,8 @@
 
 This page compares strong and eventual consistency, and the models between them, as the guarantee a replicated database gives about what a read can return.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--strong-vs-eventual-consistency.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A class keeps its score on three blackboards in three rooms.

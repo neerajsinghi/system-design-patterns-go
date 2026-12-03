@@ -1,5 +1,7 @@
 # Circuit Breaker
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--circuit-breaker.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The drinking fountain at the playground broke. Every thirsty kid still walked all the way over, pressed the button, waited and waited, and crowded around while the fixer tried to work.

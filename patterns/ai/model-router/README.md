@@ -1,5 +1,7 @@
 # Model Router (LLM Cascades)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--ai--model-router.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the toy repair shop, every broken toy went to the master fixer, who is slow and costs lots of stickers. Even a loose wheel waited all morning.

@@ -2,6 +2,8 @@
 
 This page compares MongoDB, Apache Cassandra and Amazon DynamoDB as the operational database for a workload that has outgrown a single relational node.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--mongodb-vs-cassandra-vs-dynamodb.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Three toy shops have too many toys for one room.
