@@ -1,5 +1,7 @@
 # Materialized View (Incremental Maintenance)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--materialized-view.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 How many jars of each kind are in the pantry? Every time someone asked, a kid went in and counted every single jar, which took ages. Now a chalkboard on the door keeps the totals.

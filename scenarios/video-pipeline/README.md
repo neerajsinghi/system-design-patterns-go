@@ -1,5 +1,7 @@
 # Scenario: Uploads That Never Finish Processing
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--video-pipeline.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 One painter copied a very big painting while the customer waited at the door. The customer gave up and asked again, so more painters started the same painting. Everyone got busy, and a tiny drawing took until bedtime. When a painter went home, that work started from nothing.

@@ -1,5 +1,7 @@
 # Scenario: The Chat App Shows the Same Message Twice
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--duplicate-chat-messages.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Ana sent notes to Ben across the playground through a helper, then waited for a wave back. Whenever Ana was behind the slide and missed the wave, Ana wrote the note again, and Ben got it twice. After three quick tries Ana gave up, so some notes never came.

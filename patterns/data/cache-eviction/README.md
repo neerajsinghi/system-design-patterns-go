@@ -1,5 +1,7 @@
 # Cache Eviction Policies (FIFO, LRU, LFU, W-TinyLFU)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--cache-eviction.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Your toy box is full, so every new toy pushes an old one out. Which one? Drop whichever you haven't touched lately, and a friend's big bag of toys, each played with once, shoves out your teddy. Drop the least played, and a baby rattle you loved long ago stays forever.
@@ -42,11 +44,11 @@ When the window overflows, the key it pushes out competes with the main region's
 ```mermaid
 flowchart LR
     New[new key] --> W[window LRU<br/>1% of capacity]
-    W -- "evicted candidate" --> A{sketch:<br/>freq(candidate) ><br/>freq(victim)?}
+    W -- "evicted candidate" --> A{"sketch:<br/>freq(candidate) ><br/>freq(victim)?"}
     M[main LRU<br/>99% of capacity] -- "LRU victim" --> A
     A -- yes --> In[candidate joins main,<br/>victim is dropped]
     A -- no --> Out[candidate is dropped,<br/>victim stays]
-    R[every Get] -. "increment" .-> S[(count-min sketch<br/>4 rows, halved every<br/>10 × capacity reads)]
+    R[every Get] -. "increment" .-> S[("count-min sketch<br/>4 rows, halved every<br/>10 × capacity reads")]
     S -.-> A
 ```
 

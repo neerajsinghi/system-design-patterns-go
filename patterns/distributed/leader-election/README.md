@@ -6,6 +6,8 @@
 > Consul, or a database row updated with compare-and-swap, or use a consensus
 > library rather than writing your own.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--leader-election.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Only one kid can be line leader, or the class walks off in two directions. The leader wears a numbered badge and must keep running back to flip the sand timer on Teacher's desk.

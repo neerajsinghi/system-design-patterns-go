@@ -1,5 +1,7 @@
 # Strangler Fig
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--strangler-fig.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The old playground is falling apart, but kids play there every day, so nobody can shut it for a whole summer to build a new one.

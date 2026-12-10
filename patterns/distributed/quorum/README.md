@@ -1,5 +1,7 @@
 # Quorum Reads and Writes (N / R / W)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--quorum.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At summer camp, three friends each carry a card saying what game comes next, with a number in the corner. Waiting for all three is slow, and one is always off at the lake.

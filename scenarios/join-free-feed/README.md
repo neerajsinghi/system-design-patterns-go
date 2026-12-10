@@ -1,5 +1,7 @@
 # Scenario: The Home Feed JOIN That Melts the Database
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--join-free-feed.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Every time Sam asked, "What did my friends draw?" the teacher walked to each friend's folder, looked through all their drawings, counted every sticker and sorted the newest. As friends piled up, the walking took all evening, and kids gave up waiting. More teachers helped only briefly.

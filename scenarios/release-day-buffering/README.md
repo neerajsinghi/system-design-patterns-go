@@ -1,5 +1,7 @@
 # Scenario: Everyone Buffers When the New Season Drops
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--release-day-buffering.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A new storybook came out at noon. Every town library had no copy, and all ran to the one printer at once. The printer collapsed, got back up, and they all ran back, so it collapsed again. Later, when the printer closed for a while, libraries whose copies had grown too old had nothing to lend.

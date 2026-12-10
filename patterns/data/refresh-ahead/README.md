@@ -1,5 +1,7 @@
 # Refresh-Ahead (TTL Jitter and Probabilistic Early Refresh)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--refresh-ahead.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the picnic, all the lemonade jugs were filled together, so they all went stale together. Everyone stood thirsty while new jugs got made all at once.
@@ -37,8 +39,8 @@ flowchart TD
     G[Get key] --> E{entry cached<br/>and not expired?}
     E -- no --> L{load already<br/>in flight?}
     L -- yes --> W[wait for that load]
-    L -- no --> D[load from DB,<br/>store with TTL × (1 − jitter·rand)]
-    E -- yes --> X{XFetch:<br/>now − δ·β·ln(rand) ≥ expiry?}
+    L -- no --> D["load from DB,<br/>store with TTL × (1 − jitter·rand)"]
+    E -- yes --> X{"XFetch:<br/>now − δ·β·ln(rand) ≥ expiry?"}
     X -- no --> H[return cached value]
     X -- "yes (one reader)" --> R[reload now, store,<br/>return new value]
     R -. "if the reload fails" .-> H

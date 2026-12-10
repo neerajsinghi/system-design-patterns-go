@@ -1,5 +1,7 @@
 # Tiered Cache (CDN Edges, Origin Shield, Pre-warming)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--tiered-cache.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A new coloring page comes out, and every kid runs to their toy shop counter. Each shop keeps a copy to share, but on the first day no shop has one. They all call the artist at the same moment, and the artist can't keep up.

@@ -12,6 +12,7 @@ Every page follows the same shape:
 - **Decision guide:** a flowchart from your requirements to a choice.
 - **Trade-offs in depth, common misconceptions and interview follow-ups.**
 - **In this repo:** links to the patterns and scenarios that implement the underlying ideas.
+- **Video:** a narrated conversation between two engineers over the same diagrams, with its script in `conversation.md`.
 
 ## Data stores
 

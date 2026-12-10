@@ -2,6 +2,8 @@
 
 A comparison of the three common ways to push fresh data from a server to browsers and apps, for live feeds, notifications, chat and collaborative features.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--websocket-vs-sse-vs-long-polling.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Three kids want to know when the cookies are ready. Mia asks the baker, and the baker stays quiet until a batch is done, answers, and Mia asks again. Leo sits by the kitchen door, and the baker calls out every batch as it comes, but Leo can only listen. Ava and the baker each hold a walkie-talkie, so both can talk any time, but the batteries run down and someone has to keep asking "still there?"

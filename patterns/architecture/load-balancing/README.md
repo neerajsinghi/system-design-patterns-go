@@ -1,5 +1,7 @@
 # Load Balancing
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--load-balancing.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Everyone at the grocery store used to pick the first checkout line. One cashier was buried in carts while the others had nothing to do. So a helper at the front sent shoppers to each line in turn. That worked until one cashier got slow. Shoppers kept arriving, and that line kept growing.

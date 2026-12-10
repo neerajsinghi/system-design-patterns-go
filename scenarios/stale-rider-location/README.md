@@ -1,5 +1,7 @@
 # Scenario: The Map Shows the Rider in the Wrong Place
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--stale-rider-location.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Kids watched the pizza rider as a dot on a map. The dot moved only now and then, from an old note, so the rider rang the bell while the map said far away. Late notes replaced newer ones, and the dot jumped backward. In a tunnel, the dot sat there looking sure.

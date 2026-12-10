@@ -1,5 +1,7 @@
 # Distributed Lock with Fencing Tokens
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--distributed-lock-fencing.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Only one kid at a time may build on the big block tower. Teacher hands out turns with a numbered sticker, and each turn lasts until the sand timer ends. Mia gets sticker three, then falls asleep. The sand runs out, so Leo gets sticker four and builds.

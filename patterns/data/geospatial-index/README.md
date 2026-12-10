@@ -1,5 +1,7 @@
 # Geospatial Index (geohash)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--geospatial-index.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Hide and seek in a huge park: you want friends close by, but asking every kid how far away they are takes all day. So the park gets chalked into squares as wide as you want to look, and each square keeps a list of who is in it.

@@ -1,5 +1,7 @@
 # Scenario: One Short Link Takes Down the URL Shortener
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--hot-short-link.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 On parade day, three helpers at a booth each kept their own set of direction cards. Everyone wanted the same card, "Where does the parade start?" Only one helper had it. That helper was swamped, and people asking for other cards from that helper got no answer either. A fourth helper changed nothing.

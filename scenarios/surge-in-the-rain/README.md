@@ -1,5 +1,7 @@
 # Scenario: Surge Pricing Misses the Rain
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--surge-in-the-rain.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 When rain hit downtown, everyone wanted a taxi. But the taxi boss set one price for the whole city, after checking a stack of old calls every so often. So the rainy side stayed too cheap, no extra drivers came, and people waited. The dry side paid extra for nothing. After the rain stopped, the price went up anyway.

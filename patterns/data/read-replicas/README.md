@@ -1,5 +1,7 @@
 # Read Replicas (Leader-Follower Replication)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--read-replicas.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At summer camp, everyone kept asking the one camp leader what was happening today, and the leader couldn't keep up. So now only the leader writes new plans on the big board. Helpers copy them onto small boards around camp, and kids ask the helpers. Copies run a bit late.

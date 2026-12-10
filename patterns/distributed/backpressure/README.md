@@ -1,5 +1,7 @@
 # Backpressure
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--backpressure.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A toy machine makes teddy bears faster than Ravi can wrap them. The bears pile up on the belt, higher and higher, until the whole heap crashes down and every unwrapped bear is lost.

@@ -2,6 +2,8 @@
 
 A comparison of Apache Kafka and RabbitMQ as the backbone for moving messages and events between services.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--kafka-vs-rabbitmq.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Two ways to share class news. First, the teacher writes every note in one big notebook and never tears out a page. Each kid keeps a bookmark and reads at their own speed, and a new kid can start from page one. Second, a helper reads the label on each note and drops it in the right kids' trays. A kid takes a note, says "got it", and the note is gone. If a kid wanders off without saying it, the helper gives that note to someone else.

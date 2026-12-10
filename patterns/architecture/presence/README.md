@@ -1,5 +1,7 @@
 # Presence
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--presence.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The tree house club has a board with everyone's name on it. While you play up there, you ring a little bell now and then, and your name stays up. If your bell stops, even if you slipped away without a goodbye, your name comes down by itself.

@@ -1,5 +1,7 @@
 # Saga (Choreography)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--saga-choreography.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Nobody is the boss at this lemonade stand. Everyone just listens and shouts. Ana takes your coins and shouts, "Paid!" Ben hears that and goes to pour. If Ben is out of lemons, Ben shouts, "No lemons!" Ana hears that, hands your coins back, and shouts, "Coins back!" Cy hears that and tells you there's no lemonade today.

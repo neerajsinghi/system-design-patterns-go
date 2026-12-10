@@ -1,5 +1,7 @@
 # Event Sourcing
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--event-sourcing.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Noor's piggy bank had a note saying how many coins were inside. Every time it changed, Noor rubbed the number out and wrote a new one. Then one day the coins looked wrong, and nobody could say why.

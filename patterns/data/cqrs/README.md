@@ -1,5 +1,7 @@
 # CQRS (Command Query Responsibility Segregation)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--cqrs.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The playground shed got far too busy. The shed keeper had to say yes or no to borrowing balls and also answer every kid asking, "What's running low?" Everyone waited.

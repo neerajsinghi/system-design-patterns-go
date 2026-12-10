@@ -1,5 +1,7 @@
 # Hedged Requests
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--hedged-requests.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The art class needs glue, and two cupboards hold the same glue. You send Ana to the first one. Usually Ana is back quickly, but once in a while Ana gets stuck behind a jammed door and everyone waits.

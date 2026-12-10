@@ -1,5 +1,7 @@
 # Hot-Key Salting (Write Sharding of Partition Keys)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--hot-key-salting.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Helpers carry birthday cards to the classroom cubbies, and each helper looks after some of the cubbies. No helper can carry more than so many cards. On Sam's birthday, everyone sends one. Sam's helper gets swamped and turns cards away, even for other kids, while the other helpers stand idle.

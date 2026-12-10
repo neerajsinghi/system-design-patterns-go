@@ -1,5 +1,7 @@
 # Write-Through Cache
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--write-through-cache.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The little tag on the fish bowl says when the fish last ate, so you don't have to walk down the hall to the big notebook. But tags can be wrong, and overfed fish get sick.

@@ -1,5 +1,7 @@
 # Idempotent Consumer (Inbox)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--idempotent-consumer.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Notes travel across the classroom saying "Give Nia one sticker." The kid passing a note never hears if it got there, so sometimes a copy gets sent too. Nia ends up with extra stickers.
@@ -51,7 +53,7 @@ sequenceDiagram
     L-->>P: ack
     Note over L: offsets 12 and 13 both hold p-7
     L->>C: offset 12, p-7
-    C->>DB: BEGIN; p-7 in inbox? no; balance += 50; INSERT inbox(p-7); COMMIT
+    C->>DB: BEGIN, p-7 in inbox? no, balance += 50, INSERT inbox(p-7), COMMIT
     Note over C: crash before committing offset 13
     C->>L: restart: committed offset is 12
     L->>C: offset 12, p-7 (redelivery)

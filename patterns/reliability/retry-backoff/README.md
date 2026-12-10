@@ -1,5 +1,7 @@
 # Retry with Exponential Backoff and Jitter
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--retry-backoff.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Your friends all call base on their walkie-talkies, but a crackle hits and nobody gets through. So everyone calls again at once, and again, and the noise piles up until base can't hear a single word.

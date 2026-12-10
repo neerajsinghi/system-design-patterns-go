@@ -2,6 +2,8 @@
 
 This page compares relational databases with the four main NoSQL families (document, key-value, wide-column and graph) as places to keep an application's system of record.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--sql-vs-nosql.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A family keeps its things in a big cupboard. Every shelf has a label, every box on a shelf is the same size, and a list on the door says which box goes with which. Finding anything is easy, but only one person fits in front of the cupboard.

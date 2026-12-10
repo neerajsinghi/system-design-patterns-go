@@ -1,5 +1,7 @@
 # Retry Budget
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--retry-budget.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 On the school bus, the rule was "ask up to three times." Then the driver's speaker went crackly, and nobody heard the answers. Every kid asked three times, and the poor driver could barely think.

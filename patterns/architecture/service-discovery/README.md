@@ -1,5 +1,7 @@
 # Service Discovery
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--service-discovery.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the fire station, the firefighters keep moving to new trucks, and one who goes home sick never says goodbye. Nobody can remember who is where.

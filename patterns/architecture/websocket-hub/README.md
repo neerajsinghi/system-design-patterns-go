@@ -1,5 +1,7 @@
 # WebSocket Hub
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--websocket-hub.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At summer camp, each kid holds a tin-can phone on a string tied to one cabin helper, and both can talk anytime. Bo's string goes to a different cabin than Alma's. To reach Bo, Alma's helper checks the big camp list, then tells Bo's helper, who talks into Bo's can.

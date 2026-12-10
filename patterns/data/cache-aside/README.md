@@ -1,5 +1,7 @@
 # Cache-Aside (Lazy Loading)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--cache-aside.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Going down to the cellar for cookies takes ages, so the kitchen has a cookie jar. Look in the jar first. Empty? Fetch cookies from the cellar, fill the jar, and eat. Cookies that sit too long get tossed.

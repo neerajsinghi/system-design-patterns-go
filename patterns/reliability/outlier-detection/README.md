@@ -1,5 +1,7 @@
 # Outlier Detection (Passive Ejection)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--outlier-detection.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Five helpers serve lunch. One helper gets slow, not sick, just slow. Ask "Are you okay?" and the answer is "Yes." But every fifth kid now stands in the lunch line for ages.

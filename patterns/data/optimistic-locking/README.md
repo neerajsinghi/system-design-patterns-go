@@ -1,5 +1,7 @@
 # Optimistic Locking (Versioned Compare-and-Set)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--optimistic-locking.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Two kids looked at the weekend sign-up sheet for the class hamster. Both saw "free." Both wrote their names, and the second name covered the first. One kid went home sure the hamster was coming.

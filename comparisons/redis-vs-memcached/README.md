@@ -2,6 +2,8 @@
 
 Three in-memory key-value servers compared for the jobs teams actually give them: a cache in front of a database, and a fast shared store for counters, sessions, queues and leaderboards.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--redis-vs-memcached.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Two helpers keep things on a big table so nobody has to walk to the far cupboard. The first helper has many hands and only holds plain boxes, each with a name tag. When the table fills up, the dustiest box goes back. The second helper works alone but can hold lists, piles sorted by score and tally sheets, and writes a diary so things survive a nap. Later, the second helper's family split in two, and both halves still do the same job.

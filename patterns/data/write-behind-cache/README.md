@@ -1,5 +1,7 @@
 # Write-Behind (Write-Back) Cache
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--write-behind-cache.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 On the back garden trampoline, you want your bounce count kept in the big book indoors. Running inside after every bounce means hardly any bouncing. And only the newest count matters.

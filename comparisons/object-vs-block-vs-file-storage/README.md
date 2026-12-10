@@ -2,6 +2,8 @@
 
 Three ways to store bytes in the cloud, compared for the job of picking where each kind of data should live: Amazon S3 (object), Amazon EBS (block) and Amazon EFS (file), with their Azure and Google Cloud equivalents.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--object-vs-block-vs-file-storage.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Think of three places to keep your things. The first is a giant warehouse with numbered boxes. You hand over a whole box and get a ticket, and anyone with the ticket can fetch it, but you cannot open a box there and swap one crayon. The second is your own desk drawer, right next to you, very quick, but only you can reach it. The third is the classroom cupboard with labelled shelves that the whole class can open at once.

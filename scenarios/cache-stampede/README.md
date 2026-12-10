@@ -1,5 +1,7 @@
 # Scenario: The Cache Takes Down the Database
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--cache-stampede.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The bakery window had a card for every cake, showing its price, and each card faded after a while. One morning the baker wrote all the cards at once, so they all faded at once. Everyone rushed inside to ask the baker, five people for every cake. The baker couldn't keep up, no new cards got written, and the crowd kept coming back.

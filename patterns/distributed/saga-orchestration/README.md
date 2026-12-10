@@ -1,5 +1,7 @@
 # Saga (Orchestration)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--saga-orchestration.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Zoe is planning a birthday party with a clipboard. There's no way to get everything at once, so Zoe goes step by step: ask Ben for the cake, ask Mo for the balloons, ask the park for the big bouncy castle. The park says no.

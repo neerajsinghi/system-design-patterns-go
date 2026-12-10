@@ -1,5 +1,7 @@
 # Scenario: One Slow Service Takes Down Every Product Page
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--cascading-failure.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Helpers packed picnic boxes with a sandwich, an apple, a juice and, if possible, a sticker. One day a sticker kid got very slow. Helpers stood waiting there until nobody was left to pack anything. Hungry kids asked again and again, which made it worse, all for a sticker nobody needed.

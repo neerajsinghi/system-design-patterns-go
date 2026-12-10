@@ -1,5 +1,7 @@
 # Two-Phase Commit (2PC)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--two-phase-commit.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The class wants a big toy swap, but it only happens if everybody can do it. So Teacher takes a vote. Voting yes means holding your toy tight, letting nobody else play with it, and promising not to change your mind. One no, and everybody keeps their toy.

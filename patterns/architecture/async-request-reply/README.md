@@ -1,5 +1,7 @@
 # Async Request-Reply
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--async-request-reply.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Ava wants a giant birthday cake, which takes all morning. The bakery won't let anyone wait at the counter that long, so Ava gets sent away and asks again. The baker thinks it's a new order and starts another cake. Lots of baking, and Ava still has no cake.

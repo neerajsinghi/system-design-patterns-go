@@ -2,6 +2,8 @@
 
 Three ways to structure a backend, compared for the job of letting a growing number of engineers keep shipping one product without stepping on each other or breaking production.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--monolith-vs-microservices.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 A class builds one huge castle out of blocks. At first everyone builds on the same table, and it is quick, because you can grab any block you need. As the class grows, kids knock over each other's towers. So the table gets taped into areas, one per group, with a door between areas. Later, some groups move to their own tables in other rooms. Nobody knocks their towers over now, but every time they need a block from another group, they must walk down the hall and ask.

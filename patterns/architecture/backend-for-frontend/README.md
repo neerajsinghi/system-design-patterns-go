@@ -1,5 +1,7 @@
 # Backend for Frontend (BFF)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--backend-for-frontend.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 One kitchen feeds very different guests. The grown-ups' table wants every dish with all the sides. The tiny table only wants a small plate, fast. A single waiter kept bringing the tiny table far too much food.

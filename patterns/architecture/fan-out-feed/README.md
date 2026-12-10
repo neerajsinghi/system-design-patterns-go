@@ -1,5 +1,7 @@
 # Fan-out Feed (push, pull, hybrid)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--fan-out-feed.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Every kid in town has a little mailbox. When Theo draws a picture, Theo drops a copy in each friend's box. That's easy with a few friends. But the mayor has the whole town as friends, and all that copying would take forever.

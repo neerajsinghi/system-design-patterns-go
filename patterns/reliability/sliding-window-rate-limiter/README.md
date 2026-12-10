@@ -1,5 +1,7 @@
 # Sliding Window Rate Limiter
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--sliding-window-rate-limiter.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The pony can give five rides an hour. The old rule counted rides until the big clock chimed, then started over. So kids rode five times just before the chime and five times just after. That's ten rides in a blink, and one very tired pony.

@@ -1,5 +1,7 @@
 # Idempotency Key
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--idempotency-key.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 You hand your coin to the ice cream truck, but the music is so loud you can't hear if it worked. Pay again and you might pay twice. Walk off and you might get nothing.

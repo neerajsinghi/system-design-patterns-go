@@ -1,5 +1,7 @@
 # Publish/Subscribe
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--pub-sub.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Kiran writes a dinosaur club flyer. Walking to every member's desk is slow, and one kid who isn't there holds everything up.

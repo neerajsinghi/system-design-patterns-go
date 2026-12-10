@@ -1,5 +1,7 @@
 # RAG Retrieval (chunking, hybrid search, grounded prompts)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--ai--rag-retrieval.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 At the pet shop, Theo answers questions from memory. But the turtle feeding rule changed last spring, and Theo still says the old one. Asked about a new pet, Theo makes something up.

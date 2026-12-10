@@ -1,5 +1,7 @@
 # Consistent Hashing
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--data--consistent-hashing.mp4) (video, 5 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Cupcakes sit around a big round birthday table, and each cupcake belongs to the next kid sitting clockwise from it. When one more friend arrives, that friend sits down and takes only the cupcakes just before their new seat. Everyone else keeps theirs.

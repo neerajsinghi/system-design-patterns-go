@@ -1,5 +1,7 @@
 # Windowed Stream Aggregation (event time, watermarks, allowed lateness)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--distributed--windowed-stream-aggregation.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Kids at the pond count ducks for each part of the morning. Every spotter writes the time on a slip and sends it to the tally table. Some slips come late, so counting by arrival puts ducks in the wrong part.

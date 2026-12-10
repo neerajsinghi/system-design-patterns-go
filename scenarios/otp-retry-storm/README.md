@@ -1,5 +1,7 @@
 # Scenario: OTP Codes Stop Arriving at Peak Traffic
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--otp-retry-storm.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 On report card day, every child needed a secret word, and one runner carried the words. When the runner slowed down, the office sent three tries, each child asked three times, and worried kids asked again. The runner got buried. Each new word cancelled the last, so late words no longer worked. A few pranksters kept asking too.

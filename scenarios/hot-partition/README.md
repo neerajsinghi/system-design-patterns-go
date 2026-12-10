@@ -1,5 +1,7 @@
 # Scenario: One Poll Throttles the Votes Table
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/scenarios--hot-partition.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 The school kept votes in ten jars, and each question always used the same jar. A jar could only take so many beans at a time. During the talent show, the whole school voted on one question. That jar overflowed, and kids voting on other questions in it were turned away, though other jars sat nearly empty. More jars didn't help.

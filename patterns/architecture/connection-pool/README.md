@@ -1,5 +1,7 @@
 # Connection Pool
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--architecture--connection-pool.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Blowing up a raft takes a long time. At the pond, every kid used to puff up a new raft, float once, and let the air out. Everyone spent the day puffing, and when the pond got too full, new rafts were turned away.

@@ -2,6 +2,8 @@
 
 A comparison of processing data in bounded chunks after the fact (batch, typified by Apache Spark) and processing it continuously as it arrives (streaming, typified by Apache Flink and Kafka Streams), for analytics, pipelines and event-driven features.
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/comparisons--batch-vs-stream-processing.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 There are two ways to count cookies sold at the fair. One grown-up waits until the fair closes, piles up every receipt, and counts them all at once. It is calm and cheap, but nobody knows the total until bedtime. A helper at the gate counts each receipt the moment it arrives and keeps a running total on a card, so people see it right away. Receipts from far booths come late, so the helper waits a little before calling each hour's count done.

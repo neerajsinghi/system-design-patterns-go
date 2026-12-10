@@ -1,5 +1,7 @@
 # Graceful Shutdown (Connection Draining)
 
+> **Watch:** [Maya and Arjun talk it through](https://github.com/neerajsinghi/system-design-patterns-go/releases/download/videos/patterns--reliability--graceful-shutdown.mp4) (video, 6 min) · [read the conversation](conversation.md)
+
 ## Explain it like I'm 5
 
 Closing the swimming pool by blowing a whistle and pulling everyone out mid-splash would be unkind. Families already on the road would find a shut gate, too.
